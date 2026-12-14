@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:id="@+id/tvFeatureTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="#1A237E"
+        android:layout_marginBottom="10dp"/>
+
+    <TextView
+        android:id="@+id/tvGuide"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#F5F7FA"
+        android:padding="12dp"
+        android:textSize="13sp"
+        android:textColor="#263238"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="10dp"/>
+
+    <RadioGroup
+        android:id="@+id/rgCamera"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:visibility="gone"
+        android:layout_marginBottom="10dp">
+        <RadioButton
+            android:id="@+id/rbBackCamera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="دوربین عقب"
+            android:checked="true"
+            android:layout_marginEnd="20dp"/>
+        <RadioButton
+            android:id="@+id/rbFrontCamera"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="دوربین جلو"/>
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnPermissions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="۱. تایید مجوزهای لازم این بخش"
+        android:layout_marginBottom="8dp"/>
+
+    <com.google.android.material.switchmaterial.SwitchMaterial
+        android:id="@+id/switchFeature"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="۲. فعال‌سازی شنود دستورات این بخش"
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="14dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="فایل‌های ضبط‌شده این بخش (برای پخش کلیک کنید):"
+        android:textStyle="bold"
+        android:textColor="#37474F"
+        android:layout_marginBottom="6dp"/>
+
+    <ListView
+        android:id="@+id/lvRecordings"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"/>
+
+</LinearLayout>
