@@ -16,11 +16,12 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        // درخواست معافیت از بهینه‌سازی باتری تا در صفحه خاموش متوقف نشود
-        val intentBattery = Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS).apply {
-            data = Uri.parse("package:$packageName")
-        }
-        try { startActivity(intentBattery) } catch (_: Exception) {}
+        try {
+            val intentBattery = Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS).apply {
+                data = Uri.parse("package:$packageName")
+            }
+            startActivity(intentBattery)
+        } catch (_: Exception) {}
 
         binding.cardAudio.setOnClickListener { openFeature(1) }
         binding.cardVideo.setOnClickListener { openFeature(2) }

@@ -15,9 +15,9 @@
 
     <application
         android:allowBackup="true"
-        android:label="دستیار کنترل صوتی"
+        android:label="دستیار هوشمند صوتی"
         android:supportsRtl="true"
-        android:theme="@style/Theme.Material3.DayNight.NoActionBar">
+        android:theme="@style/Theme.Material3.Dark.NoActionBar">
 
         <activity
             android:name=".MainActivity"
@@ -34,11 +34,24 @@
             android:name=".ScreenPermissionActivity"
             android:theme="@android:style/Theme.Translucent.NoTitleBar" />
 
+        <!-- سه سرویس مجزا برای جلوگیری از خطای امنیتی اندروید ۱۴ -->
         <service
-            android:name=".VoiceControlService"
+            android:name=".AudioVoiceService"
             android:enabled="true"
             android:exported="false"
-            android:foregroundServiceType="microphone|camera|mediaProjection" />
+            android:foregroundServiceType="microphone" />
+
+        <service
+            android:name=".CameraVoiceService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="camera|microphone" />
+
+        <service
+            android:name=".ScreenVoiceService"
+            android:enabled="true"
+            android:exported="false"
+            android:foregroundServiceType="mediaProjection|microphone" />
 
     </application>
 </manifest>

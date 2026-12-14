@@ -15,12 +15,14 @@ class ScreenPermissionActivity : AppCompatActivity() {
         ActivityResultContracts.StartActivityForResult()
     ) { result ->
         if (result.resultCode == Activity.RESULT_OK && result.data != null) {
-            val serviceIntent = Intent(this, VoiceControlService::class.java).apply {
-                putExtra("FEATURE_ID", 3)
+            val serviceIntent = Intent(this, ScreenVoiceService::class.java).apply {
                 putExtra("PROJECTION_CODE", result.resultCode)
                 putExtra("PROJECTION_DATA", result.data)
             }
             ContextCompat.startForegroundService(this, serviceIntent)
+        } else {
+            getSharedPreferences("VoiceAppPrefs", Context.MODE_PRIVATE)
+                .edit().putInt("ACTIVE_FEATURE", 0).apply()
         }
         finish()
     }

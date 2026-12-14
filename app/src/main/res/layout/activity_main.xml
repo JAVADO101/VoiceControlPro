@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F0F4F8"
+    android:background="#020617"
     android:padding="16dp">
 
     <LinearLayout
@@ -11,194 +11,228 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <com.google.android.material.card.MaterialCardView
+        <!-- هدر مدرن گرادینت -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="20dp"
-            app:cardCornerRadius="20dp"
-            app:cardBackgroundColor="#1A237E"
-            app:cardElevation="4dp">
-            <LinearLayout
+            android:background="@drawable/bg_header_gradient"
+            android:orientation="vertical"
+            android:padding="24dp"
+            android:layout_marginBottom="20dp">
+
+            <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="22dp">
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="دستیار هوشمند کنترل صوتی"
-                    android:textSize="22sp"
-                    android:textStyle="bold"
-                    android:textColor="#FFFFFF"
-                    android:gravity="center"/>
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:text="فعال‌سازی مجزا در حالت صفحه روشن، خاموش و قفل"
-                    android:textSize="13sp"
-                    android:textColor="#C5CAE9"
-                    android:gravity="center"
-                    android:layout_marginTop="6dp"/>
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
+                android:text="دستیار کنترل صوتی هوشمند"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="#F8FAFC"
+                android:gravity="center"/>
 
-        <!-- بخش ۱ -->
-        <com.google.android.material.card.MaterialCardView
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="اجرای آفلاین دستورات در صفحه روشن، خاموش و قفل"
+                android:textSize="13sp"
+                android:textColor="#94A3B8"
+                android:gravity="center"
+                android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <!-- کارت ۱: ضبط صدا -->
+        <LinearLayout
             android:id="@+id/cardAudio"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="2dp">
+            android:background="@drawable/bg_card_dark"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:src="@drawable/ic_mic"
+                android:padding="6dp"
+                android:layout_marginEnd="14dp"/>
+
             <LinearLayout
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="18dp">
+                android:layout_weight="1"
+                android:orientation="vertical">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="۱. ضبط صدا با فرمان صوتی"
+                    android:text="ضبط صدا با فرمان صوتی"
                     android:textSize="17sp"
                     android:textStyle="bold"
-                    android:textColor="#0D47A1"/>
+                    android:textColor="#38BDF8"/>
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="راهنمای دستورات، مجوزها، فعال‌سازی و لیست صداهای ضبط شده"
-                    android:textSize="13sp"
-                    android:textColor="#546E7A"
+                    android:text="شروع و توقف ضبط صدا در پس‌زمینه + آرشیو اختصاصی"
+                    android:textSize="12sp"
+                    android:textColor="#94A3B8"
                     android:layout_marginTop="4dp"/>
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
 
-        <!-- بخش ۲ -->
-        <com.google.android.material.card.MaterialCardView
+        <!-- کارت ۲: فیلم‌برداری -->
+        <LinearLayout
             android:id="@+id/cardVideo"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="2dp">
+            android:background="@drawable/bg_card_dark"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:src="@drawable/ic_videocam"
+                android:padding="6dp"
+                android:layout_marginEnd="14dp"/>
+
             <LinearLayout
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="18dp">
+                android:layout_weight="1"
+                android:orientation="vertical">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="۲. فیلم‌برداری با فرمان صوتی"
+                    android:text="فیلم‌برداری با فرمان صوتی"
                     android:textSize="17sp"
                     android:textStyle="bold"
-                    android:textColor="#1B5E20"/>
+                    android:textColor="#34D399"/>
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="انتخاب دوربین عقب/جلو، اجرا در صفحه قفل و نمایش ویدیوها"
-                    android:textSize="13sp"
-                    android:textColor="#546E7A"
+                    android:text="دوربین جلو/عقب، اجرا در صفحه قفل و گالری مخفی برنامه"
+                    android:textSize="12sp"
+                    android:textColor="#94A3B8"
                     android:layout_marginTop="4dp"/>
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
 
-        <!-- بخش ۳ -->
-        <com.google.android.material.card.MaterialCardView
+        <!-- کارت ۳: ضبط صفحه و اسکرین‌شات -->
+        <LinearLayout
             android:id="@+id/cardScreen"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="12dp"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="2dp">
+            android:background="@drawable/bg_card_dark"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:src="@drawable/ic_screen"
+                android:padding="6dp"
+                android:layout_marginEnd="14dp"/>
+
             <LinearLayout
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="18dp">
+                android:layout_weight="1"
+                android:orientation="vertical">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="۳. فیلم‌برداری از صفحه نمایش"
+                    android:text="ضبط صفحه و اسکرین‌شات صوتی"
                     android:textSize="17sp"
                     android:textStyle="bold"
-                    android:textColor="#B71C1C"/>
+                    android:textColor="#F87171"/>
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="ضبط صفحه گوشی با دستور صوتی و مدیریت فایل‌های ضبط شده"
-                    android:textSize="13sp"
-                    android:textColor="#546E7A"
+                    android:text="فیلم‌برداری از صفحه نمایش و گرفتن اسکرین‌شات با صدا"
+                    android:textSize="12sp"
+                    android:textColor="#94A3B8"
                     android:layout_marginTop="4dp"/>
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
 
-        <!-- بخش ۴ -->
-        <com.google.android.material.card.MaterialCardView
+        <!-- کارت ۴: ضبط مکالمه -->
+        <LinearLayout
             android:id="@+id/cardCall"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginBottom="20dp"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="2dp">
+            android:background="@drawable/bg_card_dark"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="18dp"
+            android:layout_marginBottom="22dp">
+
+            <ImageView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:src="@drawable/ic_call"
+                android:padding="6dp"
+                android:layout_marginEnd="14dp"/>
+
             <LinearLayout
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="18dp">
+                android:layout_weight="1"
+                android:orientation="vertical">
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="۴. ضبط مکالمه با دستور صوتی"
+                    android:text="ضبط مکالمه با دستور صوتی"
                     android:textSize="17sp"
                     android:textStyle="bold"
-                    android:textColor="#4A148C"/>
+                    android:textColor="#C084FC"/>
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="شروع ضبط خودکار با گفتن کلمات کلیدی در حین مکالمه"
-                    android:textSize="13sp"
-                    android:textColor="#546E7A"
+                    android:text="شروع ضبط خودکار با گفتن کلمات کلیدی در حین تماس"
+                    android:textSize="12sp"
+                    android:textColor="#94A3B8"
                     android:layout_marginTop="4dp"/>
             </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
+        </LinearLayout>
 
-        <!-- تماس با ما -->
-        <com.google.android.material.card.MaterialCardView
+        <!-- بخش تماس با ما -->
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            app:cardCornerRadius="16dp"
-            app:cardBackgroundColor="#E3F2FD"
-            app:cardElevation="1dp">
-            <LinearLayout
-                android:layout_width="match_parent"
+            android:background="@drawable/bg_guide_box"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="16dp">
-                <TextView
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="تماس با ما و پشتیبانی"
-                    android:textSize="16sp"
-                    android:textStyle="bold"
-                    android:textColor="#0D47A1"/>
-                <TextView
-                    android:id="@+id/tvEmail"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="ایمیل: sj807002@gmail.com"
-                    android:textSize="14sp"
-                    android:textColor="#1565C0"
-                    android:layout_marginTop="8dp"/>
-                <TextView
-                    android:id="@+id/tvPhone"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:text="تلفن: 09107500643"
-                    android:textSize="14sp"
-                    android:textColor="#1565C0"
-                    android:layout_marginTop="6dp"/>
-            </LinearLayout>
-        </com.google.android.material.card.MaterialCardView>
+                android:text="تماس با ما و پشتیبانی"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:textColor="#38BDF8"/>
+
+            <TextView
+                android:id="@+id/tvEmail"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ایمیل: sj807002@gmail.com"
+                android:textSize="14sp"
+                android:textColor="#E2E8F0"
+                android:layout_marginTop="10dp"/>
+
+            <TextView
+                android:id="@+id/tvPhone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="شماره تماس: 09107500643"
+                android:textSize="14sp"
+                android:textColor="#E2E8F0"
+                android:layout_marginTop="6dp"/>
+        </LinearLayout>
 
     </LinearLayout>
 </ScrollView>

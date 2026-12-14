@@ -2,6 +2,7 @@ package com.example.voicecontrolpro
 
 import android.net.Uri
 import android.os.Bundle
+import android.view.View
 import android.widget.MediaController
 import androidx.appcompat.app.AppCompatActivity
 import com.example.voicecontrolpro.databinding.ActivityPlayerBinding
@@ -20,11 +21,17 @@ class PlayerActivity : AppCompatActivity() {
         val file = File(filePath)
         binding.tvFileName.text = file.name
 
-        val mediaController = MediaController(this)
-        mediaController.setAnchorView(binding.videoView)
-        binding.videoView.setMediaController(mediaController)
-        binding.videoView.setVideoURI(Uri.fromFile(file))
-        binding.videoView.start()
+        if (file.extension.lowercase() == "png") {
+            binding.videoView.visibility = View.GONE
+            binding.imageView.visibility = View.VISIBLE
+            binding.imageView.setImageURI(Uri.fromFile(file))
+        } else {
+            val mediaController = MediaController(this)
+            mediaController.setAnchorView(binding.videoView)
+            binding.videoView.setMediaController(mediaController)
+            binding.videoView.setVideoURI(Uri.fromFile(file))
+            binding.videoView.start()
+        }
 
         binding.btnDelete.setOnClickListener {
             binding.videoView.stopPlayback()
